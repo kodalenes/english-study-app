@@ -1,0 +1,154 @@
+[
+  {
+    "id": "conjunctions",
+    "category": "grammar",
+    "title": "Bağlaçlar ve Geçiş İfadeleri (Conjunctions & Transitions)",
+    "description": "YÖKDİL Fen Bilimleri sınavının en belirleyici dilbilgisi alanıdır. İlk 20 soru, Cloze Test ve Cümle Tamamlama bölümlerinin omurgasını oluşturur.",
+    "examQuestionNote": "Çok Yüksek Ağırlık (İlk 20 + Cloze + Cümle Tamamlama)",
+    "examWeight": 2.2,
+    "totalUnits": 5,
+    "subtopics": [
+      { "id": "conj_1", "title": "Zıtlık Bağlaçları (although, whereas, despite, however, nevertheless)", "done": false },
+      { "id": "conj_2", "title": "Sebep-Sonuç Bağlaçları (because, since, due to, therefore, consequently, thereby)", "done": false },
+      { "id": "conj_3", "title": "Koşul ve Amaç Bağlaçları (unless, provided that, in order that, so that)", "done": false },
+      { "id": "conj_4", "title": "Zaman ve Paralellik Bağlaçları (once, until, while, as long as, by the time)", "done": false },
+      { "id": "conj_5", "title": "İkili Bağlaçlar ve Ekleme (not only... but also, whether... or, furthermore)", "done": false }
+    ]
+  },
+  {
+    "id": "prepositions",
+    "category": "grammar",
+    "title": "Edatlar ve Edat Öbekleri (Prepositions)",
+    "description": "Fen metinlerinde süreç, oran, araç, yönelim ve bilimsel sebep bildiren edatlar ile fiil/sıfat-edat eşdizimleri.",
+    "examQuestionNote": "Yüksek Ağırlık (İlk 20 + Cloze Test)",
+    "examWeight": 1.7,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "prep_1", "title": "Temel Fen Edatları (through, via, by, across, within, beyond)", "done": false },
+      { "id": "prep_2", "title": "Çok Kelimeli Edat Öbekleri (in terms of, with respect to, prior to, in contrast to)", "done": false },
+      { "id": "prep_3", "title": "Akademik Fiil + Edat Eşdizimleri (depend on, result in, stem from, contribute to)", "done": false },
+      { "id": "prep_4", "title": "Sıfat/İsim + Edat Eşdizimleri (vulnerable to, resistant to, capable of, impact on)", "done": false }
+    ]
+  },
+  {
+    "id": "tenses_passive",
+    "category": "grammar",
+    "title": "Zamanlar, Kipler ve Edilgen Yapı (Tenses, Modals & Passive)",
+    "description": "Bilimsel genellemelerde Present Simple, geçmiş deneylerde Past Simple ve nesnel fen anlatımında Passive Voice kullanımı.",
+    "examQuestionNote": "Yüksek Ağırlık (İlk 20 + Cloze Test)",
+    "examWeight": 1.65,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "tp_1", "title": "Bilimsel Zaman Uyumu (Present Simple, Past Simple, Present Perfect)", "done": false },
+      { "id": "tp_2", "title": "Edilgen Yapılar (Passive Voice) ve Fen Metni Nesnelliği", "done": false },
+      { "id": "tp_3", "title": "Olasılık ve Çıkarım Kipleri (may/might/could have V3, must have V3)", "done": false },
+      { "id": "tp_4", "title": "Zaman Bağlaçlarıyla Tense Eşleştirme Stratejileri", "done": false }
+    ]
+  },
+  {
+    "id": "clauses_reductions",
+    "category": "grammar",
+    "title": "Cümlecikler, Fiilimsiler ve Kısaltmalar (Clauses & Reductions)",
+    "description": "Uzun fen cümlelerini çözümlemek için Relative/Noun Clauses, Gerund-Infinitive ve Active/Passive Participle kısaltmaları.",
+    "examQuestionNote": "Orta-Yüksek Ağırlık (İlk 20 + Çeviri + Okuma)",
+    "examWeight": 1.5,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "cr_1", "title": "Relative Clauses (which, that, where, whose, preposition + which)", "done": false },
+      { "id": "cr_2", "title": "Active/Passive Kısaltmalar (V-ing, V3, having V3, to be V3)", "done": false },
+      { "id": "cr_3", "title": "Noun Clauses (that, whether, what, the fact that)", "done": false },
+      { "id": "cr_4", "title": "Gerund & Infinitive (amaç bildiren to V1, edat sonrası V-ing)", "done": false }
+    ]
+  },
+  {
+    "id": "vocab_phrasal",
+    "category": "vocabulary",
+    "title": "Akademik Sözcük Bilgisi ve Phrasal Verbs",
+    "description": "İlk 20 soruda 6 doğrudan soru (5 kelime + 1 phrasal verb) ve tüm sınav metinlerinin anlaşılma temeli.",
+    "examQuestionNote": "6/80 Doğrudan + Tüm Sınavın Temeli",
+    "examWeight": 1.9,
+    "totalUnits": 5,
+    "subtopics": [
+      { "id": "vp_1", "title": "Fen Bilimleri Süreç Fiilleri (conduct, absorb, emit, undergo, inhibit)", "done": false },
+      { "id": "vp_2", "title": "Akademik İsimler ve Ölçüm Terimleri (phenomenon, depletion, hypothesis, precision)", "done": false },
+      { "id": "vp_3", "title": "Niteleyici Sıfatlar (substantial, vulnerable, scarce, resilient, viable)", "done": false },
+      { "id": "vp_4", "title": "Derece ve Yön Zarfları (substantially, predominantly, inevitably, scarcely)", "done": false },
+      { "id": "vp_5", "title": "Yüksek Frekanslı Phrasal Verbs (account for, carry out, stem from, rule out)", "done": false }
+    ]
+  },
+  {
+    "id": "cloze_test",
+    "category": "reading_skills",
+    "title": "Cloze Test (Paragrafta Boşluk Doldurma)",
+    "description": "Her biri 5 soruluk 2 akademik fen paragrafında bağlam içi edat, bağlaç, gramer ve kelime seçimi.",
+    "examQuestionNote": "10/80 Soru (21–30. Sorular)",
+    "examWeight": 1.4,
+    "totalUnits": 3,
+    "subtopics": [
+      { "id": "cl_1", "title": "Paragraf İçi Bağlaç ve Akış Takibi", "done": false },
+      { "id": "cl_2", "title": "Edat ve Passive/Kısaltma Boşluklarını Hızlı Eleme", "done": false },
+      { "id": "cl_3", "title": "Çıkmış YÖKDİL Fen Cloze Test Analizleri", "done": false }
+    ]
+  },
+  {
+    "id": "sentence_completion",
+    "category": "reading_skills",
+    "title": "Cümle Tamamlama (Sentence Completion)",
+    "description": "Yarım verilen fen cümlesini bağlaç mantığı, referans zamir (it/they/this) ve zaman uyumuyla tamamlama.",
+    "examQuestionNote": "11/80 Soru (31–41. Sorular)",
+    "examWeight": 1.6,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "sc_1", "title": "Zıtlık ve Sebep-Sonuç Yönü (Artı/Eksi Anlam) Takibi", "done": false },
+      { "id": "sc_2", "title": "Referans Zamirler (this, such, they, those) ile Şık Eleme", "done": false },
+      { "id": "sc_3", "title": "Zaman ve Özne Bütünlüğü Kontrolü", "done": false },
+      { "id": "sc_4", "title": "Çıkmış YÖKDİL Fen Cümle Tamamlama Setleri", "done": false }
+    ]
+  },
+  {
+    "id": "translation",
+    "category": "translation",
+    "title": "Çeviri Teknikleri (EN → TR ve TR → EN)",
+    "description": "YÖKDİL'de 12 soruyla çok yüksek getiri sağlayan, öge eşleştirme (özne-yüklem-bağlaç) odaklı hızlı çözüm bölümü.",
+    "examQuestionNote": "12/80 Soru (42–53. Sorular)",
+    "examWeight": 1.65,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "tr_1", "title": "Ana Fiil (Yüklem) ve Zaman/Edilgen Eşleştirmesi", "done": false },
+      { "id": "tr_2", "title": "Bağlaç ve Yan Cümlecik Karşılıkları (EN → TR)", "done": false },
+      { "id": "tr_3", "title": "Türkçe Uzun Sıfat Tamlamalarını Relative Clause'a Çevirme (TR → EN)", "done": false },
+      { "id": "tr_4", "title": "Çıkmış YÖKDİL Fen 12'li Çeviri Hız Pratiği", "done": false }
+    ]
+  },
+  {
+    "id": "paragraph_skills",
+    "category": "reading_skills",
+    "title": "Paragraf Tamamlama & Anlam Bütünlüğünü Bozan Cümle",
+    "description": "Akademik paragrafta mantıksal boşluğu doldurma (6 soru) ve akışı bozan ilgisiz cümleyi ayıklama (6 soru).",
+    "examQuestionNote": "12/80 Soru (54–65. Sorular)",
+    "examWeight": 1.5,
+    "totalUnits": 4,
+    "subtopics": [
+      { "id": "ps_1", "title": "Paragraf Tamamlama: Boşluk Öncesi ve Sonrası Bağlantı İpuçları", "done": false },
+      { "id": "ps_2", "title": "Referans İfadeler (However, For instance, This process) ile Akış Kurma", "done": false },
+      { "id": "ps_3", "title": "Anlam Bozan Cümle: Konu-Odak Kayması ve Zaman Sapması Tespiti", "done": false },
+      { "id": "ps_4", "title": "Çıkmış Fen Paragraf Bütünlüğü Setleri", "done": false }
+    ]
+  },
+  {
+    "id": "reading_passages",
+    "category": "reading_skills",
+    "title": "Fen Bilimleri Okuma Parçaları (Reading Comprehension)",
+    "description": "5 akademik metin ve her metne ait 3 soru: ana fikir, çıkarım (inference), detay tarama (scanning) ve tutum soruları.",
+    "examQuestionNote": "15/80 Soru (66–80. Sorular)",
+    "examWeight": 2.0,
+    "totalUnits": 5,
+    "subtopics": [
+      { "id": "rp_1", "title": "Soru Kökü Analizi ve Anahtar Kelime Tarama (Scanning)", "done": false },
+      { "id": "rp_2", "title": "Paraphrasing (Eş Anlamlı İfade) Yakalama Becerisi", "done": false },
+      { "id": "rp_3", "title": "Çıkarım (It can be inferred / understood) Soruları", "done": false },
+      { "id": "rp_4", "title": "Ana Fikir ve Başlık (Main Purpose / Best Title) Soruları", "done": false },
+      { "id": "rp_5", "title": "Süreli 5 Metinlik Fen Okuma Pratiği", "done": false }
+    ]
+  }
+]

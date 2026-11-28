@@ -1,0 +1,257 @@
+[
+  {
+    "id": "diag_v1",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 1,
+    "prompt": "Engineers must ____ the structural integrity of the bridge before reopening it to heavy traffic.",
+    "options": ["determine", "collapse", "abandon", "confuse"],
+    "correctIndex": 0,
+    "explanationTr": "'determine' (belirlemek, saptamak) mühendislik ve fen metinlerinde en sık çıkan çekirdek fiillerdendir."
+  },
+  {
+    "id": "diag_v2",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 1,
+    "prompt": "Solar panels ____ sunlight directly into electrical energy using photovoltaic cells.",
+    "options": ["restrict", "convert", "postpone", "ignore"],
+    "correctIndex": 1,
+    "explanationTr": "'convert ... into' (dönüştürmek) enerji ve fizik metinlerinin temel fiil kalıbıdır."
+  },
+  {
+    "id": "diag_v3",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 1,
+    "prompt": "The sudden ____ of methane from thawing permafrost accelerates global warming.",
+    "options": ["release", "obstacle", "receipt", "shelter"],
+    "correctIndex": 0,
+    "explanationTr": "'release' (salınım, serbest bırakma) çevre ve kimya metinlerinde yüksek frekanslıdır."
+  },
+  {
+    "id": "diag_v4",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 1,
+    "prompt": "A ____ increase in battery efficiency has made electric vehicles far more practical.",
+    "options": ["fragile", "substantial", "reluctant", "hostile"],
+    "correctIndex": 1,
+    "explanationTr": "'substantial' (önemli, kayda değer) miktar/artış nitelemesinde YÖKDİL'de sıkça sorulur."
+  },
+  {
+    "id": "diag_v5",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 2,
+    "prompt": "Certain heavy metals can ____ the growth of beneficial soil bacteria even at low concentrations.",
+    "options": ["inhibit", "enhance", "compile", "fluctuate"],
+    "correctIndex": 0,
+    "explanationTr": "'inhibit' (engellemek, baskılamak) biyoloji ve kimya metinlerinde çok sık geçer."
+  },
+  {
+    "id": "diag_v6",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 2,
+    "prompt": "Deep-sea organisms are uniquely adapted to ____ extreme hydrostatic pressure.",
+    "options": ["withstand", "evaporate", "deplete", "exaggerate"],
+    "correctIndex": 0,
+    "explanationTr": "'withstand' (dayanmak, karşı koymak) malzeme bilimi ve ekoloji metinlerinde öne çıkar."
+  },
+  {
+    "id": "diag_v7",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 2,
+    "prompt": "Freshwater resources are becoming increasingly ____ in arid regions due to prolonged droughts.",
+    "options": ["abundant", "scarce", "redundant", "arbitrary"],
+    "correctIndex": 1,
+    "explanationTr": "'scarce' (kıt, nadir) kaynak ve çevre bilimleri sorularının klasik sıfatıdır."
+  },
+  {
+    "id": "diag_v8",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 2,
+    "prompt": "The new alloy ____ significant thermal stress without losing its magnetic properties.",
+    "options": ["undergoes", "neglects", "contradicts", "disrupts"],
+    "correctIndex": 0,
+    "explanationTr": "'undergo' (maruz kalmak, bir süreçten geçmek) YÖKDİL Fen'in en sık çıkan fiillerindendir."
+  },
+  {
+    "id": "diag_v9",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 3,
+    "prompt": "Fossil fuel combustion ____ nearly three-quarters of global greenhouse gas emissions.",
+    "options": ["accounts for", "rules out", "puts off", "breaks into"],
+    "correctIndex": 0,
+    "explanationTr": "'account for' (oran oluşturmak / açıklamak) YÖKDİL'de en sık sorulan phrasal verb'lerden biridir."
+  },
+  {
+    "id": "diag_v10",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 3,
+    "prompt": "Based on the spectroscopic readings, astronomers were able to ____ the presence of liquid water on the exoplanet.",
+    "options": ["stem from", "rule out", "bring about", "carry out"],
+    "correctIndex": 1,
+    "explanationTr": "'rule out' (olasılık dışı bırakmak, elemek) bilimsel hipotez değerlendirmelerinde sık kullanılır."
+  },
+  {
+    "id": "diag_v11",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 3,
+    "prompt": "The coral reefs are ____ vulnerable to ocean acidification, threatening entire marine food webs.",
+    "options": ["scarcely", "acutely", "merely", "tentatively"],
+    "correctIndex": 1,
+    "explanationTr": "'acutely' (şiddetli/keskin biçimde) 'vulnerable' sıfatıyla güçlü bir akademik eşdizim oluşturur."
+  },
+  {
+    "id": "diag_v12",
+    "section": "vocab",
+    "topicId": "vocab_phrasal",
+    "tier": 3,
+    "prompt": "The rapid ____ of stratospheric ozone in the late twentieth century prompted an international ban on CFCs.",
+    "options": ["depletion", "equilibrium", "precision", "synthesis"],
+    "correctIndex": 0,
+    "explanationTr": "'depletion' (tükenme, incelme) atmosfer ve kaynak metinlerinin temel isimlerindendir."
+  },
+  {
+    "id": "diag_g1",
+    "section": "grammar",
+    "topicId": "conjunctions",
+    "tier": 2,
+    "prompt": "____ wind turbines generate clean electricity without direct carbon emissions, their intermittent output requires reliable energy storage.",
+    "options": ["Because", "Although", "Therefore", "Despite"],
+    "correctIndex": 1,
+    "explanationTr": "İki cümlecik arasında zıtlık vardır ve boşluktan sonra tam cümle geldiği için 'Although' doğrudur ('Despite' isim öbeği ister)."
+  },
+  {
+    "id": "diag_g2",
+    "section": "grammar",
+    "topicId": "conjunctions",
+    "tier": 2,
+    "prompt": "The newly developed catalyst lowers the activation energy of the reaction, ____ reducing industrial fuel consumption by 20%.",
+    "options": ["whereas", "thereby", "unless", "in spite of"],
+    "correctIndex": 1,
+    "explanationTr": "'thereby + V-ing' (bu sayede / böylece) fen metinlerinde sonuç bildiren çok yaygın bir yapıdır."
+  },
+  {
+    "id": "diag_g3",
+    "section": "grammar",
+    "topicId": "conjunctions",
+    "tier": 3,
+    "prompt": "____ the high initial cost of geothermal drilling, the long-term operating expenses remain remarkably low.",
+    "options": ["Even though", "Despite", "However", "Whereas"],
+    "correctIndex": 1,
+    "explanationTr": "Boşluktan sonra bir isim öbeği ('the high initial cost...') geldiği için zıtlık edatı 'Despite' seçilmelidir."
+  },
+  {
+    "id": "diag_g4",
+    "section": "grammar",
+    "topicId": "prepositions",
+    "tier": 2,
+    "prompt": "Heat is transferred ____ the vacuum of space primarily ____ electromagnetic radiation.",
+    "options": ["across / through", "between / among", "under / against", "during / beside"],
+    "correctIndex": 0,
+    "explanationTr": "Uzay boşluğu boyunca ('across') ve radyasyon vasıtasıyla ('through') edatları fizik bağlamına tam uyar."
+  },
+  {
+    "id": "diag_g5",
+    "section": "grammar",
+    "topicId": "prepositions",
+    "tier": 2,
+    "prompt": "Many coastal aquifers are increasingly vulnerable ____ saltwater intrusion as sea levels rise.",
+    "options": ["with", "to", "from", "about"],
+    "correctIndex": 1,
+    "explanationTr": "'vulnerable to' (-e karşı savunmasız/açık) sabit sıfat+edat eşdizimidir."
+  },
+  {
+    "id": "diag_g6",
+    "section": "grammar",
+    "topicId": "tenses_passive",
+    "tier": 2,
+    "prompt": "Since the Hubble Space Telescope ____ in 1990, it ____ over a million observations of distant galaxies.",
+    "options": ["launched / made", "was launched / has made", "has been launched / makes", "is launched / had made"],
+    "correctIndex": 1,
+    "explanationTr": "'Since + Past Simple (was launched, 1990)' ana cümlede 'Present Perfect (has made)' gerektirir; teleskop fırlatıldığı için edilgendir."
+  },
+  {
+    "id": "diag_g7",
+    "section": "grammar",
+    "topicId": "tenses_passive",
+    "tier": 2,
+    "prompt": "Photosynthesis is the biochemical process by which light energy ____ into chemical energy by autotrophic organisms.",
+    "options": ["is converted", "was converting", "has converted", "converts"],
+    "correctIndex": 0,
+    "explanationTr": "Evrensel bilimsel gerçekler Present Simple Passive ('is converted') ile anlatılır."
+  },
+  {
+    "id": "diag_g8",
+    "section": "grammar",
+    "topicId": "clauses_reductions",
+    "tier": 2,
+    "prompt": "The microplastics ____ in Arctic ice cores indicate that plastic pollution has reached even the most remote ecosystems.",
+    "options": ["finding", "detected", "to detect", "detecting"],
+    "correctIndex": 1,
+    "explanationTr": "'which were detected' yapısının pasif kısaltması olarak V3 ('detected') kullanılır."
+  },
+  {
+    "id": "diag_g9",
+    "section": "grammar",
+    "topicId": "clauses_reductions",
+    "tier": 3,
+    "prompt": "Quantum computing relies on phenomena ____ classical physics cannot fully explain.",
+    "options": ["where", "whose", "that", "what"],
+    "correctIndex": 2,
+    "explanationTr": "'phenomena' ismini niteleyen nesne konumlu Relative Clause için 'that' (veya 'which') gerekir."
+  },
+  {
+    "id": "diag_g10",
+    "section": "grammar",
+    "topicId": "sentence_completion",
+    "tier": 2,
+    "prompt": "While lithium-ion batteries currently dominate portable electronics, ____.",
+    "options": [
+      "solid-state alternatives are being actively researched for higher energy density and safety",
+      "they were invented in the late twentieth century for cameras",
+      "because lithium is a relatively light alkali metal",
+      "so that engineers could easily discard older nickel batteries"
+    ],
+    "correctIndex": 0,
+    "explanationTr": "'While' zıtlık kurar; mevcut baskın teknolojiye (lithium-ion) karşılık yeni alternatiflerin (solid-state) araştırılması anlam bütünlüğünü sağlar."
+  },
+  {
+    "id": "diag_g11",
+    "section": "grammar",
+    "topicId": "translation",
+    "tier": 2,
+    "prompt": "Hangisi 'Because graphene conducts electricity more efficiently than silicon, it could revolutionize future microchips.' cümlesinin en doğru çevirisidir?",
+    "options": [
+      "Grafen elektriği silikondan daha verimli ilettiği için gelecekteki mikroçiplerde devrim yaratabilir.",
+      "Grafen elektriği silikondan daha verimli iletse de gelecekteki mikroçiplerde devrim yaratmıştır.",
+      "Gelecekteki mikroçiplerde devrim yaratacak olan grafen, silikondan daha ucuzdur.",
+      "Silikon elektriği grafenden daha hızlı ilettiğinden yeni mikroçipler geliştirilmektedir."
+    ],
+    "correctIndex": 0,
+    "explanationTr": "'Because' (-dığı için) ve 'could revolutionize' (devrim yaratabilir) eşleşmesi yalnızca A şıkkında doğrudur."
+  },
+  {
+    "id": "diag_g12",
+    "section": "grammar",
+    "topicId": "reading_passages",
+    "tier": 3,
+    "prompt": "Passage: 'Unlike conventional concrete, self-healing bio-concrete contains dormant bacteria that activate when water enters micro-cracks, precipitating limestone to seal the damage.' — What can be inferred?",
+    "options": [
+      "Water penetration triggers the repair mechanism in bio-concrete.",
+      "Conventional concrete is completely immune to micro-cracks.",
+      "Bacteria in bio-concrete remain permanently active even in dry conditions.",
+      "Limestone prevents water from reaching the surface of bridges."
+    ],
+    "correctIndex": 0,
+    "explanationTr": "'activate when water enters micro-cracks' ifadesinden suyun çatlağa girmesinin onarım mekanizmasını tetiklediği çıkarılır."
+  }
+]
